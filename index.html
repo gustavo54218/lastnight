@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#000000"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Last Night"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="icon-192.png">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<title>LAST NIGHT – Zombie Survival 4.08</title>
+<title>LAST NIGHT – Zombie Survival 4.09</title>
 <style>
 :root{--p:rgba(244,240,230,.96);--t:#1b1b1b;--a:#b03a2e;--b:rgba(0,0,0,.5);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--p:rgba(16,18,22,.96);--t:#ece8de}}
@@ -56,6 +56,7 @@ img.gi{height:1.1em;width:auto;vertical-align:-.2em}
 .r input{width:55%}.s{font-size:11px;opacity:.7}
 #bE{position:fixed;left:50%;top:calc(50% - 76px);transform:translateX(-50%);display:none;border-radius:26px;width:auto;min-width:128px;height:48px;padding:0 18px;font-size:16px;font-weight:bold;letter-spacing:1px;background:linear-gradient(#7a4a22,#55301a);border:2px solid #e6c27a;color:#fff6dc;box-shadow:0 3px 10px #000a;z-index:4}
 </style><style>#fm{position:fixed;inset:0;z-index:20;background:#1b1917;overflow:hidden}#fm canvas{position:absolute;inset:0}#fm .fn{position:absolute;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;border:3px solid #8a7f6c;background:rgba(40,34,30,.82);color:#e8dcc0;font-size:22px;font-weight:bold;line-height:1;padding:0;box-shadow:0 0 14px #000a}#fm .fn small{display:block;font-size:11px;color:#e6c27a;margin-top:2px;letter-spacing:1px}#fm .fn.lk{opacity:.55;border-color:#555}#fm .fn.dn{border-color:#d6b056}#fm .fn.sl{box-shadow:0 0 0 3px #c0392b88,0 0 18px #c0392b;animation:fp 1.2s infinite}@keyframes fp{50%{transform:translate(-50%,-50%) scale(1.1)}}#fm .fi{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);transform:translateX(-50%);width:min(92%,440px);background:rgba(24,20,18,.92);border:1px solid #8a7f6c66;border-radius:12px;padding:10px 14px;color:#e8dcc0;font-size:13px}#fm .fi p{margin:4px 0 8px}#fm .fi button{margin-right:8px;padding:8px 16px;border-radius:8px;border:1px solid #d6b056;background:#5a2a1e;color:#fff;font-weight:bold}#fm .fi .fb{background:#333;border-color:#777}</style></head><body>
+<div id="bs" style="position:fixed;inset:0;z-index:99999;background:#04060d;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .45s"><div style="font:900 clamp(34px,min(13vw,17vh),72px)/1 Impact,'Arial Black',system-ui,sans-serif;letter-spacing:.07em;color:#ece6d4;text-shadow:0 0 22px rgba(176,58,46,.75),0 3px 0 #4a120d,0 7px 16px #000">LAST <b style="color:#c4352a">NIGHT</b></div><div style="margin-top:14px;font:600 13px system-ui;letter-spacing:.3em;color:#b9b3a2">CARREGANDO…</div></div><script>setTimeout(function(){var e=document.getElementById("bs");if(e)e.remove()},9000)</script>
 <style>#ti,#in{position:fixed;inset:0;display:none;background:#04060d;overflow:hidden}#ti{z-index:8}#in{z-index:10;transition:opacity .7s}
 #tc,#ic{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;background:#04060d}
 .tlg{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 7%);text-align:center;pointer-events:none}
@@ -1304,7 +1305,7 @@ else{const cv=$('tc');if(cv)paint(cv,t,1)}}
 function introStart(){inOn=1;inT0=performance.now();window._tap=0;IN.style.display='block';IN.style.opacity=1;IN.innerHTML='<canvas id="ic"></canvas><div class="tlg"><div class="lg">LAST <b>NIGHT</b></div><div class="ls">ZOMBIE SURVIVAL</div></div><div id="ib"><div id="it"></div><div class="pb"><i id="ip"></i></div><div id="ipc">0%</div></div>';
 try{aud();if(MODE=='B')trk('intro')}catch(e){}IN.onpointerdown=()=>{window._tap=1;try{aud()}catch(e){}};if(!tiRaf)tiRaf=requestAnimationFrame(tiLoop)}
 function introDone(){inOn=0;IN.style.opacity=0;setTimeout(()=>{IN.style.display='none';IN.innerHTML=''},800);titleShow()}
-function titleShow(){tiOn=1;mm='t';G.pz=1;TI.style.display='block';TI.innerHTML='<canvas id="tc"></canvas><button id="tcfg" data-a="cfg">⚙</button><div class="tlg"><div class="lg">LAST <b>NIGHT</b></div><div class="ls">ZOMBIE SURVIVAL</div></div><button id="tmd" data-a="modes">MODOS</button><div class="tv">v4.08</div>';
+function titleShow(){tiOn=1;mm='t';G.pz=1;TI.style.display='block';TI.innerHTML='<canvas id="tc"></canvas><button id="tcfg" data-a="cfg">⚙</button><div class="tlg"><div class="lg">LAST <b>NIGHT</b></div><div class="ls">ZOMBIE SURVIVAL</div></div><button id="tmd" data-a="modes">MODOS</button><div class="tv">v4.09</div>';
 try{setDrone(0);trk('menu')}catch(e){}if(!tiRaf)tiRaf=requestAnimationFrame(tiLoop)}
 function tiHide(){tiOn=0;TI.style.display='none';TI.innerHTML='';try{trkStop();setDrone(1)}catch(e){}}
 TI.onclick=e=>{const a=e.target.closest('[data-a]');if(a)act(a.dataset.a,a.dataset.v)};
@@ -1427,4 +1428,5 @@ function modesPanel(){const sv=readSave();show('<h3>Modos</h3><div class="mc"><d
 function cfgPanel(n){show('<h3>Configurações</h3>'+sl()+'<p class="s">'+HELP+'</p>'+(n?'<p class="s">'+n+'</p>':'')+'<button data-a="tut">Rever tutorial</button><button data-a="cl">Fechar</button>')}
 
 rs();genMap();newGame();G.pz=1;introStart();requestAnimationFrame(loop);
+{const e=document.getElementById("bs");if(e){e.style.opacity=0;setTimeout(()=>e.remove(),500)}}
 </script></body></html>
